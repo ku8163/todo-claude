@@ -44,7 +44,7 @@ export default function Home() {
       <div className="w-full max-w-lg bg-white dark:bg-zinc-800 rounded-2xl shadow-xl p-10">
         {/* タイトル */}
         <h1 className="text-2xl font-bold text-zinc-800 dark:text-zinc-100 mb-8 text-center tracking-tight">
-          Todoアプリ
+          My App
         </h1>
 
         {/* 入力エリア */}
